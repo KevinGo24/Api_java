@@ -42,6 +42,6 @@ jobs:
       - name: Desplegar en Azure App Service
         uses: Azure/webapps-deploy@v3
         with:
-          app-name: ${{ secrets.AZURE_WEBAPP_NAME }}
-          publish-profile: ${{ secrets.AZURE_WEBAPP_PUBLISH_PROFILE }}
+          app-name: ${{ vars.AZURE_WEBAPP_NAME }}
+          publish-profile: ${{ secrets.AZUREAPPSERVICE_PUBLISHPROFILE_275C52E2AAFC4E61A8C91E978DA63931 }}
           package: api-productos-1.0.0.jar

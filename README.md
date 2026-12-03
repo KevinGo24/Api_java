@@ -107,7 +107,7 @@ cd demo
 
 ## CI/CD en GitHub Actions
 
-El workflow de `.github/workflows/ci-cd.yml` ejecuta pruebas en cada push y pull request. Para desplegar al hacer push a `main`, configura los secretos `AZURE_WEBAPP_NAME` y `AZURE_WEBAPP_PUBLISH_PROFILE` en el repositorio y crea un App Service Linux con Java 21. El despliegue no ocurrirá hasta que se configure ese perfil de publicación. Configura también en App Service la base de datos y Blob Storage.
+El workflow de `.github/workflows/ci-cd.yml` ejecuta pruebas en cada push y pull request. Para desplegar al hacer push a `main`, configura la variable de repositorio `AZURE_WEBAPP_NAME` con el nombre de la App Service y el secreto de perfil de publicación que referencia el workflow. Crea un App Service Linux con Java 21. Configura también en App Service la base de datos y Blob Storage.
 
 ## Material de estudio
 
